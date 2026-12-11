@@ -90,7 +90,7 @@ def main():
     contention = summarize_contention(out_dir / "contention_threads.csv", out_dir / "contention_sim_edf.csv")
 
     summary = {
-        "manuscript_title": "Deterministic DMA Fault Containment for Reliable Real-Time Industrial Edge Systems",
+        "manuscript_title": "A Post-Reset Lifecycle Contract for Shared Resources and Deadline-Aware Admission in Industrial Edge Systems",
         "platform": {
             "system": platform.system(),
             "machine": platform.machine(),
@@ -133,14 +133,14 @@ def main():
     md = "\n".join([
         "# Reproduction Summary",
         "",
-        "Manuscript: **Deterministic DMA Fault Containment for Reliable Real-Time Industrial Edge Systems**",
+        "Manuscript: **A Post-Reset Lifecycle Contract for Shared Resources and Deadline-Aware Admission in Industrial Edge Systems**",
         "",
         f"- Host: `{platform.system()} {platform.machine()}`, Python `{platform.python_version()}`",
-        f"- Bounded Model Checking (Tables S1 & S2): **8/8 configurations**, max **{summary['bounded_model_check']['max_states']:,} states / {summary['bounded_model_check']['max_transitions']:,} transitions**, **0 violations**, **{summary['bounded_model_check']['conditional_release_checks_2_3_2']}/720** conditional release reachability checks passed.",
+        f"- Bounded Model Checking: **8/8 configurations**, max **{summary['bounded_model_check']['max_states']:,} states / {summary['bounded_model_check']['max_transitions']:,} transitions**, **0 violations**, **{summary['bounded_model_check']['conditional_release_checks_2_3_2']}/720** conditional release reachability checks passed.",
         f"- 32-bit Counter Boundary Probe: `{len(counter_rows)}/6` `UINT32_MAX` rollover assertions passed (`lease_generation` and `epoch`).",
         f"- E1 Late-DMA Containment (C11 runtime): `Eager` corrupted **{e1['eager']['pre_read_contiguous_corruptions']}/{e1['eager']['pre_read_contiguous_total']}** pre-read contiguous runs; `Domain-drain` and `Per-lease` had **0** corruptions.",
         f"- E2 Paired C-Runtime Replay: **{e2['total_runs']} runs ({e2['total_requests']:,} requests)**, **0 isolation collisions**; peak `pool=2` staggered-ACK gain **+{peak_p2['delta_lease_minus_domain_pp']:.2f} pp**; `pool=8` delta **0.00 pp**; `unconfirmed` delta **0.00 pp**.",
-        f"- Proposition 1 1080p Capacity Sweep: peak **+{peak_cap['delta_pp']:.2f} pp** (`capacity={peak_cap['capacity']}`, `skew={peak_cap['skew_scale']}S`, 95% CI `[{peak_cap['ci95_lo']:.2f}, {peak_cap['ci95_hi']:.2f}]`); `capacity >= 4` delta **0.00 pp**.",
+        f"- 1080p Capacity Sweep: peak **+{peak_cap['delta_pp']:.2f} pp** (`capacity={peak_cap['capacity']}`, `skew={peak_cap['skew_scale']}S`, 95% CI `[{peak_cap['ci95_lo']:.2f}, {peak_cap['ci95_hi']:.2f}]`); `capacity >= 4` delta **0.00 pp**.",
         f"- Micro-op Latency (`allocator_cost`, 5,000 reps): stale-check p50 **{alloc['stale_check_ns']['p50_ns']} ns**, release p50 **{alloc['release_ns']['p50_ns']} ns**, admission p50 **{alloc['admission_ns']['p50_ns']} ns**.",
         f"- Store-Buffering Microbenchmark (`seq_cst_fence`): **{sb_seq['zero_zero']}/{sb_seq['iterations']}** reordered `(0,0)` outcomes.",
         f"- Protected Copy Isolation: **{protected_copy['total_verified_hashes']}/{protected_copy['total_verified_hashes']}** SHA-256 payload hashes verified across `224x224`, `1080p`, and `4K` under 0/1/4 concurrent retired writers.",

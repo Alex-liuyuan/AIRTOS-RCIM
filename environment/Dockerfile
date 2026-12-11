@@ -1,4 +1,4 @@
-# Reproducible Linux base environment for Deterministic DMA Fault Containment artifact.
+# Reproducible Linux base environment for the AIRTOS-RCIM artifact.
 # All core verification and runtime benchmarks require only GCC (C11 + pthreads) and Python 3 stdlib.
 FROM ubuntu:22.04
 

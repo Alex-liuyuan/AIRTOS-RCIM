@@ -68,7 +68,7 @@ $CC $CFLAGS \
 
 echo "Build complete (0 warnings under -Wall -Wextra -Werror)."
 
-echo "=== [2/9] Running bounded model checking (Tables S1 & S2) ==="
+echo "=== [2/9] Running bounded model checking ==="
 python3 "$SCRIPT_DIR/verification/bounded_model_check.py" "$OUT_DIR"
 
 echo "=== [3/9] Running 32-bit C counter rollover boundary probe ==="
@@ -94,7 +94,7 @@ SB_ITERS="${STORE_BUFFERING_ITERS:-200000}"
 "$BUILD_DIR/x86_store_buffering" "" "$SB_ITERS" > "$OUT_DIR/x86_store_buffering.json"
 cat "$OUT_DIR/x86_store_buffering.json"
 
-echo "=== [8/9] Running Proposition 1 capacity sweep & contract checks ==="
+echo "=== [8/9] Running capacity sweep & contract checks ==="
 python3 "$SCRIPT_DIR/experiments/run_capacity_and_contract.py" \
     "$SCRIPT_DIR/data" \
     "$OUT_DIR"

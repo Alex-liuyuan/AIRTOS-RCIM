@@ -2,11 +2,11 @@
 
 中文题名：工业边缘系统中复位后共享资源的生命周期契约与截止期感知准入
 
-This repository contains the C11 runtime, the replay inputs and the platform records used in the study. Version v1.0.0 accompanies the manuscript. The source images for the detector trials are available from [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) under CC BY-NC-SA 4.0. The MIT license in this repository covers the software.
+This repository contains the C11 runtime, the replay inputs and the platform records used in the study. Version v1.0.1 accompanies the manuscript. The source images for the detector trials are available from [MVTec AD](https://www.mvtec.com/research-teaching/datasets/mvtec-ad) under CC BY-NC-SA 4.0. The MIT license in this repository covers the software.
 
 ## Quick start
 
-Run these commands from a checkout of the v1.0.0 tag. The portable benchmark requires Linux x86-64, GCC, Bash and Python 3. The table and figure commands use Python 3.10 or newer. NumPy and Matplotlib are needed for the archived table intervals and plots.
+Run these commands from a checkout of the v1.0.1 tag. The portable benchmark requires Linux x86-64, GCC, Bash and Python 3. The table and figure commands use Python 3.10 or newer. NumPy and Matplotlib are needed for the archived table intervals and plots.
 
 ```bash
 bash code/run
@@ -35,5 +35,7 @@ The evidence/platforms/ directory contains the four per-case deadline-ablation C
 ## Redrawing main-text Figure 5
 
 From the extracted artifact root, run `python3 figures/build_figure5.py --out output` with Python 3 and Matplotlib installed. This creates a vector PDF and a PNG from the archived records. Panels (a,b) use K230 board summaries and batch medians. The original K230 DMA and control logs are in evidence/platforms/figure5_logs/. Panel (c) counts the resident_changed and changed fields of renode_e1.csv for each policy. Panels (d,e) use every timed call in the two native contention CSVs and interpolate percentiles linearly. Panel (f) reads the five QEMU system-mode completion logs under figure5_logs/. Each target used the same corpus. The RV64 user-mode reference is a separate test.
+
+Figure 4 was rendered with Matplotlib 3.10.6 and Figure 5 with Matplotlib 3.11.2.
 
 The K230 and native timing records are archived observations. The QEMU matrix configuration records the original build environment and expects the external firmware source tree and test corpus for a new firmware build. The distributed completion logs can be used directly to check the counts in Figure 5(f).
