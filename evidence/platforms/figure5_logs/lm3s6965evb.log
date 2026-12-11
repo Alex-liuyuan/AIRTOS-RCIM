@@ -1,0 +1,2 @@
+Timer with period zero, disabling
+AIRTOS_ARM_FORMAL_PASS machine=lm3s6965evb loader_cases=7950 schedule_cases=24548 coherency_cases=1000000 failures=0

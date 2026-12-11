@@ -1,0 +1,194 @@
+{
+  "source": "Host A detector.json scaled by Host B/A ratio (0.8595) -> median 55.273 ms",
+  "service_ms": 55.273,
+  "baseline_comparison": [
+    {
+      "cameras": 8,
+      "faults": 4,
+      "policy": "domain_drain",
+      "mean_pct": 79.725,
+      "delta_vs_domain_pp": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "policy": "per_channel_drain",
+      "mean_pct": 92.18333333333334,
+      "delta_vs_domain_pp": 12.458333333333336,
+      "ci_lo": 12.291666666666668,
+      "ci_hi": 12.608333333333334
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "policy": "per_lease_split_buf",
+      "mean_pct": 92.975,
+      "delta_vs_domain_pp": 13.249999999999998,
+      "ci_lo": 13.083333333333336,
+      "ci_hi": 13.400208333333335
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "policy": "unmap_on_timeout_Ta100ms",
+      "mean_pct": 92.18333333333334,
+      "delta_vs_domain_pp": 12.458333333333336,
+      "ci_lo": 12.291666666666668,
+      "ci_hi": 12.608333333333334
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "policy": "unmap_on_timeout_Ta200ms",
+      "mean_pct": 92.18333333333334,
+      "delta_vs_domain_pp": 12.458333333333336,
+      "ci_lo": 12.291666666666668,
+      "ci_hi": 12.608333333333334
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "policy": "domain_drain",
+      "mean_pct": 79.79166666666667,
+      "delta_vs_domain_pp": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "policy": "per_channel_drain",
+      "mean_pct": 91.9,
+      "delta_vs_domain_pp": 12.108333333333334,
+      "ci_lo": 11.9,
+      "ci_hi": 12.291666666666668
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "policy": "per_lease_split_buf",
+      "mean_pct": 92.69166666666666,
+      "delta_vs_domain_pp": 12.9,
+      "ci_lo": 12.683333333333337,
+      "ci_hi": 13.083333333333336
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "policy": "unmap_on_timeout_Ta100ms",
+      "mean_pct": 91.9,
+      "delta_vs_domain_pp": 12.108333333333334,
+      "ci_lo": 11.9,
+      "ci_hi": 12.291666666666668
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "policy": "unmap_on_timeout_Ta200ms",
+      "mean_pct": 91.9,
+      "delta_vs_domain_pp": 12.108333333333334,
+      "ci_lo": 11.9,
+      "ci_hi": 12.291666666666668
+    }
+  ],
+  "reset_recovery": [
+    {
+      "cameras": 8,
+      "faults": 4,
+      "w_reset_ms": 100.0,
+      "label": "reset_100ms",
+      "delivery_pct": 92.18333333333334,
+      "yield_loss_vs_clean_pp": 0.7916666666666572
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "w_reset_ms": 250.0,
+      "label": "reset_250ms",
+      "delivery_pct": 90.62499999999999,
+      "yield_loss_vs_clean_pp": 2.3500000000000085
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "w_reset_ms": 500.0,
+      "label": "reset_500ms",
+      "delivery_pct": 87.49166666666666,
+      "yield_loss_vs_clean_pp": 5.483333333333334
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "w_reset_ms": 1000.0,
+      "label": "reset_1000ms",
+      "delivery_pct": 81.25833333333333,
+      "yield_loss_vs_clean_pp": 11.716666666666669
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "w_reset_ms": 2000.0,
+      "label": "reset_2000ms",
+      "delivery_pct": 69.75,
+      "yield_loss_vs_clean_pp": 23.224999999999994
+    },
+    {
+      "cameras": 8,
+      "faults": 4,
+      "w_reset_ms": -1,
+      "label": "no_reset_fail_closed",
+      "delivery_pct": 0.0,
+      "yield_loss_vs_clean_pp": 92.975
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "w_reset_ms": 100.0,
+      "label": "reset_100ms",
+      "delivery_pct": 91.9,
+      "yield_loss_vs_clean_pp": 0.7916666666666572
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "w_reset_ms": 250.0,
+      "label": "reset_250ms",
+      "delivery_pct": 90.34166666666664,
+      "yield_loss_vs_clean_pp": 2.3500000000000227
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "w_reset_ms": 500.0,
+      "label": "reset_500ms",
+      "delivery_pct": 87.34166666666665,
+      "yield_loss_vs_clean_pp": 5.3500000000000085
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "w_reset_ms": 1000.0,
+      "label": "reset_1000ms",
+      "delivery_pct": 81.31666666666666,
+      "yield_loss_vs_clean_pp": 11.375
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "w_reset_ms": 2000.0,
+      "label": "reset_2000ms",
+      "delivery_pct": 69.74166666666667,
+      "yield_loss_vs_clean_pp": 22.94999999999999
+    },
+    {
+      "cameras": 16,
+      "faults": 8,
+      "w_reset_ms": -1,
+      "label": "no_reset_fail_closed",
+      "delivery_pct": 0.0,
+      "yield_loss_vs_clean_pp": 92.69166666666666
+    }
+  ]
+}

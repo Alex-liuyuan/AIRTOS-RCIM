@@ -1,0 +1,122 @@
+{
+  "scope": "Host B actual CPU copy and concurrent CPU writers; all sources already owned/stable, retired writes disjoint; not physical DMA",
+  "excluded_costs": [
+    "allocation",
+    "capture completion synchronization",
+    "IOMMU invalidation"
+  ],
+  "baseline_memory": "one stable healthy capture + one destination + one retained allocation per writer, all frame-sized",
+  "conditions": [
+    {
+      "bytes": 150528,
+      "writers": 0,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 2500.0,
+      "p95_ns": 3975.0,
+      "p99_ns": 7804.99999999999,
+      "retired_write_counts": []
+    },
+    {
+      "bytes": 150528,
+      "writers": 1,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 2500.0,
+      "p95_ns": 3625.0,
+      "p99_ns": 10619.999999999936,
+      "retired_write_counts": [
+        34
+      ]
+    },
+    {
+      "bytes": 150528,
+      "writers": 4,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 2500.0,
+      "p95_ns": 4925.0,
+      "p99_ns": 16389.99999999986,
+      "retired_write_counts": [
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "bytes": 6220800,
+      "writers": 0,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 229000.0,
+      "p95_ns": 392050.0,
+      "p99_ns": 472099.9999999999,
+      "retired_write_counts": []
+    },
+    {
+      "bytes": 6220800,
+      "writers": 1,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 354600.0,
+      "p95_ns": 578875.0,
+      "p99_ns": 700919.9999999995,
+      "retired_write_counts": [
+        1064
+      ]
+    },
+    {
+      "bytes": 6220800,
+      "writers": 4,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 305450.0,
+      "p95_ns": 693875.0,
+      "p99_ns": 860399.9999999997,
+      "retired_write_counts": [
+        1060,
+        1044,
+        1063,
+        1061
+      ]
+    },
+    {
+      "bytes": 24883200,
+      "writers": 0,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 1322250.0,
+      "p95_ns": 1654975.0,
+      "p99_ns": 1951354.9999999995,
+      "retired_write_counts": []
+    },
+    {
+      "bytes": 24883200,
+      "writers": 1,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 1843200.0,
+      "p95_ns": 2240350.0,
+      "p99_ns": 2492674.9999999995,
+      "retired_write_counts": [
+        1774
+      ]
+    },
+    {
+      "bytes": 24883200,
+      "writers": 4,
+      "samples": 256,
+      "verified_hashes": 256,
+      "p50_ns": 2591300.0,
+      "p95_ns": 3109600.0,
+      "p99_ns": 3611410.0,
+      "retired_write_counts": [
+        1486,
+        1474,
+        1474,
+        1489
+      ]
+    }
+  ]
+}

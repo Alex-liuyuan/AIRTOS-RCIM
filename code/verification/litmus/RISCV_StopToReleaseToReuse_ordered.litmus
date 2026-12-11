@@ -1,0 +1,11 @@
+RISCV StopToReleaseToReuse_ordered
+{
+0:x1=data; 0:x3=stopped; 1:x3=stopped; 1:x5=free; 2:x1=data; 2:x5=free;
+}
+P0 | P1 | P2;
+li x6,1 | lw x2,0(x3) | lw x2,0(x5);
+sw x6,0(x1) | fence r,rw | fence r,rw;
+fence rw,w | li x6,1 | lw x4,0(x1);
+sw x6,0(x3) | fence rw,w | ;
+ | sw x6,0(x5) | ;
+exists (1:x2=1 /\ 2:x2=1 /\ 2:x4=0)

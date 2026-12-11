@@ -1,0 +1,149 @@
+{
+  "analysis": {
+    "baselines": {
+      "candidate_only": {
+        "false_accept": 3932,
+        "false_reject": 0,
+        "true_accept": 4178,
+        "true_reject": 1890
+      },
+      "fifo": {
+        "false_accept": 27,
+        "false_reject": 355,
+        "true_accept": 3823,
+        "true_reject": 5795
+      },
+      "fixed_priority": {
+        "false_accept": 29,
+        "false_reject": 380,
+        "true_accept": 3798,
+        "true_reject": 5793
+      },
+      "no_admission": {
+        "false_accept": 5822,
+        "false_reject": 0,
+        "true_accept": 4178,
+        "true_reject": 0
+      },
+      "simedf_plus": {
+        "false_accept": 0,
+        "false_reject": 0,
+        "true_accept": 4178,
+        "true_reject": 5822
+      }
+    },
+    "rtthread_corpus": {
+      "bytes": 49085520,
+      "loader_cases": 7950,
+      "schedule_scenarios": 24548,
+      "sha256": "c818ff4428b417d870e8d7b62b5696ee25e94deb4c2be8158441129bbc450906"
+    },
+    "wcet_sensitivity": {
+      "0.50": {
+        "accepted_under_wcet": 4178,
+        "actual_deadline_misses": 0,
+        "model_valid": true
+      },
+      "0.80": {
+        "accepted_under_wcet": 4178,
+        "actual_deadline_misses": 0,
+        "model_valid": true
+      },
+      "1.00": {
+        "accepted_under_wcet": 4178,
+        "actual_deadline_misses": 0,
+        "model_valid": true
+      },
+      "1.05": {
+        "accepted_under_wcet": 4178,
+        "actual_deadline_misses": 446,
+        "model_valid": false
+      },
+      "1.20": {
+        "accepted_under_wcet": 4178,
+        "actual_deadline_misses": 1145,
+        "model_valid": false
+      }
+    }
+  },
+  "base_aeg_sha256": "e823492eb9abe21d150a26355c28b1ca9242ec923cca9bc04d7ca4a08d3ef106",
+  "core1": {
+    "host": {
+      "cases": 7950,
+      "elapsed_s": 0.012425743,
+      "first_mismatch": [],
+      "mismatches": 0
+    },
+    "pairwise_classes": 105,
+    "qemu_riscv64": {
+      "cases": 7950,
+      "elapsed_s": 0.033663449,
+      "first_mismatch": [],
+      "mismatches": 0
+    },
+    "single_classes": 15
+  },
+  "core2": {
+    "host_bounded": {
+      "elapsed_s": 0.003368986,
+      "exact_matches": 2048,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 2048
+    },
+    "host_multiseed": {
+      "elapsed_s": 0.335804705,
+      "exact_matches": 7500,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 7500
+    },
+    "host_small": {
+      "elapsed_s": 0.058917158,
+      "exact_matches": 10000,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 10000
+    },
+    "host_stress": {
+      "elapsed_s": 0.212462166,
+      "exact_matches": 5000,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 5000
+    },
+    "qemu_bounded": {
+      "elapsed_s": 0.028528509,
+      "exact_matches": 2048,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 2048
+    },
+    "qemu_multiseed": {
+      "elapsed_s": 1.045972144,
+      "exact_matches": 7500,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 7500
+    },
+    "qemu_small": {
+      "elapsed_s": 0.261029945,
+      "exact_matches": 10000,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 10000
+    },
+    "qemu_stress": {
+      "elapsed_s": 0.685585748,
+      "exact_matches": 5000,
+      "first_mismatch": [],
+      "mismatches": 0,
+      "scenarios": 5000
+    }
+  },
+  "failed_checks": [],
+  "schema": "airtos.formal-software.v2",
+  "seed": 3469352998,
+  "status": "PASS",
+  "stress_seed_count": 30
+}

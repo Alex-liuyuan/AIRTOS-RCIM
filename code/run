@@ -1,0 +1,131 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CAPSULE_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+# Write outputs to ../results when present or requested,
+# while supporting read-only /code mounts by compiling into a temporary directory.
+if [[ -n "${RESULTS_DIR:-}" ]]; then
+    OUT_DIR="$RESULTS_DIR"
+elif [[ -d "$CAPSULE_ROOT/results" ]]; then
+    OUT_DIR="$CAPSULE_ROOT/results"
+elif [[ -d "/results" && -w "/results" ]]; then
+    OUT_DIR="/results"
+else
+    OUT_DIR="$CAPSULE_ROOT/results"
+fi
+mkdir -p "$OUT_DIR"
+
+BUILD_DIR="$(mktemp -d "${TMPDIR:-/tmp}/rcim_dma_build.XXXXXX")"
+trap 'rm -rf "$BUILD_DIR"' EXIT
+
+CC="${CC:-gcc}"
+CFLAGS="-std=c11 -O2 -Wall -Wextra -Werror"
+INC_FLAGS="-I$SCRIPT_DIR/runtime/include -I$SCRIPT_DIR/bench"
+
+RUNTIME_SRCS=(
+    "$SCRIPT_DIR/runtime/os/admission.c"
+    "$SCRIPT_DIR/runtime/os/coherency.c"
+    "$SCRIPT_DIR/runtime/os/coordinator.c"
+    "$SCRIPT_DIR/runtime/os/plan_select.c"
+    "$SCRIPT_DIR/runtime/os/recovery.c"
+    "$SCRIPT_DIR/runtime/os/resource_queue.c"
+    "$SCRIPT_DIR/runtime/os/sim_edf.c"
+    "$SCRIPT_DIR/runtime/os/tensor_memory.c"
+    "$SCRIPT_DIR/runtime/os/trace.c"
+    "$SCRIPT_DIR/runtime/runtime/evidence.c"
+    "$SCRIPT_DIR/runtime/runtime/session.c"
+)
+
+echo "=== [1/9] Compiling C11 runtime library and benchmarks ==="
+$CC $CFLAGS -fPIC -shared $INC_FLAGS \
+    "$SCRIPT_DIR/bench/bench.c" \
+    "$SCRIPT_DIR/bench/e1.c" \
+    "$SCRIPT_DIR/bench/e2.c" \
+    "${RUNTIME_SRCS[@]}" \
+    -o "$BUILD_DIR/libindustrial.so"
+
+$CC $CFLAGS $INC_FLAGS -Wl,-export-dynamic \
+    "$SCRIPT_DIR/bench/allocator_cost.c" \
+    -L"$BUILD_DIR" -Wl,-rpath,"$BUILD_DIR" -lindustrial -pthread \
+    -o "$BUILD_DIR/allocator_cost"
+
+$CC $CFLAGS $INC_FLAGS -Wl,-export-dynamic \
+    "$SCRIPT_DIR/bench/contention.c" \
+    -L"$BUILD_DIR" -Wl,-rpath,"$BUILD_DIR" -lindustrial -pthread \
+    -o "$BUILD_DIR/contention"
+
+$CC $CFLAGS $INC_FLAGS \
+    "$SCRIPT_DIR/bench/counter_boundary_probe.c" \
+    -L"$BUILD_DIR" -Wl,-rpath,"$BUILD_DIR" -lindustrial \
+    -o "$BUILD_DIR/counter_boundary_probe"
+
+$CC $CFLAGS \
+    "$SCRIPT_DIR/bench/x86_store_buffering.c" \
+    -pthread \
+    -o "$BUILD_DIR/x86_store_buffering"
+
+echo "Build complete (0 warnings under -Wall -Wextra -Werror)."
+
+echo "=== [2/9] Running bounded model checking (Tables S1 & S2) ==="
+python3 "$SCRIPT_DIR/verification/bounded_model_check.py" "$OUT_DIR"
+
+echo "=== [3/9] Running 32-bit C counter rollover boundary probe ==="
+"$BUILD_DIR/counter_boundary_probe" > "$OUT_DIR/counter_boundary_probe.csv"
+cat "$OUT_DIR/counter_boundary_probe.csv"
+
+echo "=== [4/9] Running C11 runtime E1 containment & E2 paired replay ==="
+python3 "$SCRIPT_DIR/experiments/run_c_runtime_e1_e2.py" \
+    "$BUILD_DIR/libindustrial.so" \
+    "$SCRIPT_DIR/data" \
+    "$OUT_DIR"
+
+echo "=== [5/9] Running allocator fragmentation & micro-operation cost ==="
+"$BUILD_DIR/allocator_cost" > "$OUT_DIR/allocator_cost.csv" 2> "$OUT_DIR/allocator_fragmentation.log"
+cat "$OUT_DIR/allocator_fragmentation.log"
+
+echo "=== [6/9] Running multi-thread lock contention & SimEDF+ scaling ==="
+"$BUILD_DIR/contention" > "$OUT_DIR/contention_threads.csv"
+"$BUILD_DIR/contention" scaling > "$OUT_DIR/contention_sim_edf.csv"
+
+echo "=== [7/9] Running POSIX store-buffering microbenchmark ==="
+SB_ITERS="${STORE_BUFFERING_ITERS:-200000}"
+"$BUILD_DIR/x86_store_buffering" "" "$SB_ITERS" > "$OUT_DIR/x86_store_buffering.json"
+cat "$OUT_DIR/x86_store_buffering.json"
+
+echo "=== [8/9] Running Proposition 1 capacity sweep & contract checks ==="
+python3 "$SCRIPT_DIR/experiments/run_capacity_and_contract.py" \
+    "$SCRIPT_DIR/data" \
+    "$OUT_DIR"
+
+echo "=== [9/9] Running protected-copy isolation & litmus model audit ==="
+python3 "$SCRIPT_DIR/experiments/run_protected_copy.py" "$OUT_DIR"
+
+python3 - "$SCRIPT_DIR/verification/litmus" "$OUT_DIR/litmus_inventory.json" << 'PYEOF'
+import hashlib, json, shutil, subprocess, sys
+from pathlib import Path
+
+litmus_dir = Path(sys.argv[1])
+out_path = Path(sys.argv[2])
+herd7 = shutil.which("herd7")
+files = sorted(litmus_dir.glob("*.litmus"))
+entries = []
+for f in files:
+    item = {"file": f.name, "sha256": hashlib.sha256(f.read_bytes()).hexdigest()}
+    if herd7:
+        proc = subprocess.run([herd7, str(f)], capture_output=True, text=True, check=False)
+        item["herd7_exit"] = proc.returncode
+        item["herd7_observation"] = next((line.strip() for line in proc.stdout.splitlines() if line.startswith("Observation")), "")
+    entries.append(item)
+out_path.write_text(json.dumps({
+    "herd7_available": bool(herd7),
+    "file_count": len(entries),
+    "models": entries,
+}, indent=2) + "\n")
+print(f"[Litmus] Audited {len(entries)} .litmus models (herd7_available={bool(herd7)}).", flush=True)
+PYEOF
+
+python3 "$SCRIPT_DIR/experiments/summarize_results.py" "$OUT_DIR"
+echo "=== ALL CHECKS COMPLETED SUCCESSFULLY ==="
+echo "Results written to: $OUT_DIR"

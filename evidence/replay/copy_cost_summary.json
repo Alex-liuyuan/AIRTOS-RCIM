@@ -1,0 +1,35 @@
+[
+  {
+    "bytes": 150528,
+    "samples": 5000,
+    "ns": {
+      "p50": 2500.0,
+      "p95": 2800.0,
+      "p99": 4200.0
+    },
+    "median_payload_GBs": 60.2112,
+    "scope": "CPU-to-CPU owned source copy; 4 rotating buffers, allocation excluded; no DMA or IOMMU operations"
+  },
+  {
+    "bytes": 6220800,
+    "samples": 5000,
+    "ns": {
+      "p50": 248100.0,
+      "p95": 340715.00000000006,
+      "p99": 629925.0000000027
+    },
+    "median_payload_GBs": 25.073760580411125,
+    "scope": "CPU-to-CPU owned source copy; 4 rotating buffers, allocation excluded; no DMA or IOMMU operations"
+  },
+  {
+    "bytes": 24883200,
+    "samples": 5000,
+    "ns": {
+      "p50": 1215400.0,
+      "p95": 1628325.0,
+      "p99": 2052632.0000000007
+    },
+    "median_payload_GBs": 20.473259832154024,
+    "scope": "CPU-to-CPU owned source copy; 4 rotating buffers, allocation excluded; no DMA or IOMMU operations"
+  }
+]

@@ -1,0 +1,9 @@
+RISCV DescriptorPublish_reader_only
+{
+0:x1=data; 0:x3=published; 1:x1=data; 1:x3=published;
+}
+P0 | P1;
+li x5,1 | lw x2,0(x3);
+sw x5,0(x1) | fence rw,rw;
+sw x5,0(x3) | lw x4,0(x1);
+exists (1:x2=1 /\ 1:x4=0)

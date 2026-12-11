@@ -1,0 +1,1 @@
+AIRTOS_ARM_FORMAL_PASS machine=mps2-an500 loader_cases=7950 schedule_cases=24548 coherency_cases=1000000 failures=0

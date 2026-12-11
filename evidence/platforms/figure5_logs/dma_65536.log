@@ -1,0 +1,6 @@
+/sdcard/airtos/dma_hil 250000 65536
+AIRTOS_K230_DMA_NEGATIVE cases=100 omit_clean_detected=100 omit_invalidate_detected=100 errors=0
+AIRTOS_K230_DMA cases=250000 size=65536 failures=0 elapsed_ns=178338764505 mean_ns=713355
+AIRTOS_K230_DMA_PASS
+msh />
+msh />

@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-13",
+  "design": "Post hoc matched model ablation; retains every job, release, dependency, residual, resource, tie rule and demand check; changes final deadline validation only.",
+  "evidence_zip_sha256": "75f7d2f6d20397259f9d91f508a791fe31bf36db40dfa2f945a59b3b6a7efac1",
+  "frozen_sim_edf_sha256": "49405710d38980aad02c7aeaeb79048a853e103d25f1aec717b572559e8c5d05",
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "3.12.10 (main, May 30 2025, 05:37:37) [Clang 20.1.4 ]",
+  "groups": {
+    "small": {
+      "cases": 10000,
+      "reference_accept": 4178,
+      "candidate_scope_accept": 5757,
+      "false_accept": 1579,
+      "false_reject": 0,
+      "existing_feasible_cases": 6211,
+      "existing_feasible_false_accept": 444,
+      "c_python_mismatches": 0,
+      "archive_mismatches": 0,
+      "historical_removed_work_false_accept": 3932
+    },
+    "stress": {
+      "cases": 5000,
+      "reference_accept": 9,
+      "candidate_scope_accept": 371,
+      "false_accept": 362,
+      "false_reject": 0,
+      "existing_feasible_cases": 39,
+      "existing_feasible_false_accept": 15,
+      "c_python_mismatches": 0,
+      "archive_mismatches": 0
+    },
+    "bounded": {
+      "cases": 2048,
+      "reference_accept": 766,
+      "candidate_scope_accept": 766,
+      "false_accept": 0,
+      "false_reject": 0,
+      "existing_feasible_cases": 1280,
+      "existing_feasible_false_accept": 0,
+      "c_python_mismatches": 0,
+      "archive_mismatches": 0
+    },
+    "multiseed": {
+      "cases": 7500,
+      "reference_accept": 11,
+      "candidate_scope_accept": 568,
+      "false_accept": 557,
+      "false_reject": 0,
+      "existing_feasible_cases": 65,
+      "existing_feasible_false_accept": 20,
+      "c_python_mismatches": 0,
+      "archive_mismatches": 0
+    }
+  },
+  "all_checks_passed": true,
+  "new_board_measurements": false,
+  "scope": "Model conformity and deadline-predicate ablation, not proof of model sufficiency or physical timing. Existing-feasible subset checks current jobs with the same simulator and demand guard before adding the candidate."
+}

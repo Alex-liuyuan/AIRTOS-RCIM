@@ -1,0 +1,16 @@
+{
+  "renode_version": "1.17.1",
+  "platform": "SiFive FU540 (u54_1 RV64GC) + sysbus PythonPeripheral vdma @ 0x70000000",
+  "elf_sha256": "4bee6514d42e21b268c0d6745a4cf78672fecfb817c470d758102e5685898066",
+  "cases_bin_sha256": "f109f8ed5f538d6b17ca40a17776200a2f7391a767a78d2d8ab6dcb3dcdaf0a5",
+  "arena_addr": "0x80071b80",
+  "old_frame_addr": "0x8004cf40",
+  "total_runs": 144,
+  "unique_cases": 48,
+  "dma_write_events_logged": 144,
+  "dma_stop_events_logged": 144,
+  "device_log_matches": 144,
+  "host_exact_matches": 144,
+  "mismatches": [],
+  "wall_seconds": 7.682
+}

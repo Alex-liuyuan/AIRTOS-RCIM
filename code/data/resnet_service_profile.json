@@ -1,0 +1,1275 @@
+{
+  "clean": {
+    "bottle": {
+      "correct": 81,
+      "total": 83,
+      "accuracy": 0.9759036144578314
+    },
+    "metal_nut": {
+      "correct": 107,
+      "total": 115,
+      "accuracy": 0.9304347826086956
+    }
+  },
+  "thresholds": {
+    "bottle": 7.5629658699035645,
+    "metal_nut": 7.319006443023682
+  },
+  "channels": [
+    60,
+    73,
+    78,
+    101,
+    157,
+    159,
+    161,
+    180,
+    187,
+    208,
+    239,
+    266,
+    269,
+    284,
+    323,
+    374,
+    380,
+    387,
+    392,
+    400,
+    413,
+    466,
+    467,
+    475,
+    561,
+    605,
+    620,
+    648,
+    691,
+    701,
+    703,
+    747,
+    777,
+    846,
+    877,
+    893,
+    895,
+    924,
+    934,
+    975,
+    984,
+    1032,
+    1078,
+    1123,
+    1127,
+    1140,
+    1146,
+    1165,
+    1182,
+    1255,
+    1257,
+    1267,
+    1281,
+    1304,
+    1353,
+    1356,
+    1365,
+    1412,
+    1416,
+    1433,
+    1439,
+    1448,
+    1504,
+    1520
+  ],
+  "onnx_sha256": "1d41807442578f9ebe05859b1226a8e90baae256e35faa1601e61467525ca9b3",
+  "service": {
+    "bottle/test/broken_large/000.png": {
+      "service_us": 64143,
+      "decision": 1,
+      "label": 1,
+      "score": 14.67445182800293
+    },
+    "bottle/test/broken_large/001.png": {
+      "service_us": 64321,
+      "decision": 1,
+      "label": 1,
+      "score": 13.84107494354248
+    },
+    "bottle/test/broken_large/002.png": {
+      "service_us": 64227,
+      "decision": 1,
+      "label": 1,
+      "score": 13.862497329711914
+    },
+    "bottle/test/broken_large/003.png": {
+      "service_us": 64310,
+      "decision": 1,
+      "label": 1,
+      "score": 13.714938163757324
+    },
+    "bottle/test/broken_large/004.png": {
+      "service_us": 64197,
+      "decision": 1,
+      "label": 1,
+      "score": 14.442403793334961
+    },
+    "bottle/test/broken_large/005.png": {
+      "service_us": 63890,
+      "decision": 1,
+      "label": 1,
+      "score": 16.203750610351562
+    },
+    "bottle/test/broken_large/006.png": {
+      "service_us": 63742,
+      "decision": 1,
+      "label": 1,
+      "score": 15.222830772399902
+    },
+    "bottle/test/broken_large/007.png": {
+      "service_us": 64066,
+      "decision": 1,
+      "label": 1,
+      "score": 14.773348808288574
+    },
+    "bottle/test/broken_large/008.png": {
+      "service_us": 64108,
+      "decision": 1,
+      "label": 1,
+      "score": 14.679427146911621
+    },
+    "bottle/test/broken_large/009.png": {
+      "service_us": 64077,
+      "decision": 1,
+      "label": 1,
+      "score": 11.766478538513184
+    },
+    "bottle/test/broken_large/010.png": {
+      "service_us": 64884,
+      "decision": 1,
+      "label": 1,
+      "score": 14.612112045288086
+    },
+    "bottle/test/broken_large/011.png": {
+      "service_us": 65449,
+      "decision": 1,
+      "label": 1,
+      "score": 12.654908180236816
+    },
+    "bottle/test/broken_large/012.png": {
+      "service_us": 64985,
+      "decision": 1,
+      "label": 1,
+      "score": 14.477457046508789
+    },
+    "bottle/test/broken_large/013.png": {
+      "service_us": 64733,
+      "decision": 1,
+      "label": 1,
+      "score": 14.072604179382324
+    },
+    "bottle/test/broken_large/014.png": {
+      "service_us": 64205,
+      "decision": 1,
+      "label": 1,
+      "score": 12.461793899536133
+    },
+    "bottle/test/broken_large/015.png": {
+      "service_us": 64589,
+      "decision": 1,
+      "label": 1,
+      "score": 15.164369583129883
+    },
+    "bottle/test/broken_large/016.png": {
+      "service_us": 66523,
+      "decision": 1,
+      "label": 1,
+      "score": 14.21549129486084
+    },
+    "bottle/test/broken_large/017.png": {
+      "service_us": 64677,
+      "decision": 1,
+      "label": 1,
+      "score": 14.31978988647461
+    },
+    "bottle/test/broken_large/018.png": {
+      "service_us": 64180,
+      "decision": 1,
+      "label": 1,
+      "score": 13.438987731933594
+    },
+    "bottle/test/broken_large/019.png": {
+      "service_us": 64264,
+      "decision": 1,
+      "label": 1,
+      "score": 14.979418754577637
+    },
+    "bottle/test/broken_small/000.png": {
+      "service_us": 64189,
+      "decision": 1,
+      "label": 1,
+      "score": 10.711759567260742
+    },
+    "bottle/test/broken_small/001.png": {
+      "service_us": 64201,
+      "decision": 1,
+      "label": 1,
+      "score": 13.960614204406738
+    },
+    "bottle/test/broken_small/002.png": {
+      "service_us": 64248,
+      "decision": 1,
+      "label": 1,
+      "score": 12.966826438903809
+    },
+    "bottle/test/broken_small/003.png": {
+      "service_us": 64409,
+      "decision": 1,
+      "label": 1,
+      "score": 14.586419105529785
+    },
+    "bottle/test/broken_small/004.png": {
+      "service_us": 64830,
+      "decision": 1,
+      "label": 1,
+      "score": 12.75790786743164
+    },
+    "bottle/test/broken_small/005.png": {
+      "service_us": 64851,
+      "decision": 1,
+      "label": 1,
+      "score": 11.166406631469727
+    },
+    "bottle/test/broken_small/006.png": {
+      "service_us": 64417,
+      "decision": 1,
+      "label": 1,
+      "score": 14.410167694091797
+    },
+    "bottle/test/broken_small/007.png": {
+      "service_us": 64445,
+      "decision": 1,
+      "label": 1,
+      "score": 13.548666000366211
+    },
+    "bottle/test/broken_small/008.png": {
+      "service_us": 64294,
+      "decision": 1,
+      "label": 1,
+      "score": 13.848550796508789
+    },
+    "bottle/test/broken_small/009.png": {
+      "service_us": 64773,
+      "decision": 1,
+      "label": 1,
+      "score": 13.526081085205078
+    },
+    "bottle/test/broken_small/010.png": {
+      "service_us": 64558,
+      "decision": 1,
+      "label": 1,
+      "score": 14.102948188781738
+    },
+    "bottle/test/broken_small/011.png": {
+      "service_us": 64436,
+      "decision": 1,
+      "label": 1,
+      "score": 11.309579849243164
+    },
+    "bottle/test/broken_small/012.png": {
+      "service_us": 64329,
+      "decision": 1,
+      "label": 1,
+      "score": 13.072553634643555
+    },
+    "bottle/test/broken_small/013.png": {
+      "service_us": 64891,
+      "decision": 1,
+      "label": 1,
+      "score": 12.971231460571289
+    },
+    "bottle/test/broken_small/014.png": {
+      "service_us": 65888,
+      "decision": 1,
+      "label": 1,
+      "score": 11.904706001281738
+    },
+    "bottle/test/broken_small/015.png": {
+      "service_us": 64367,
+      "decision": 1,
+      "label": 1,
+      "score": 11.476829528808594
+    },
+    "bottle/test/broken_small/016.png": {
+      "service_us": 65557,
+      "decision": 1,
+      "label": 1,
+      "score": 14.252373695373535
+    },
+    "bottle/test/broken_small/017.png": {
+      "service_us": 64340,
+      "decision": 1,
+      "label": 1,
+      "score": 12.613054275512695
+    },
+    "bottle/test/broken_small/018.png": {
+      "service_us": 64414,
+      "decision": 1,
+      "label": 1,
+      "score": 13.313275337219238
+    },
+    "bottle/test/broken_small/019.png": {
+      "service_us": 64209,
+      "decision": 1,
+      "label": 1,
+      "score": 17.601966857910156
+    },
+    "bottle/test/broken_small/020.png": {
+      "service_us": 64754,
+      "decision": 1,
+      "label": 1,
+      "score": 12.520182609558105
+    },
+    "bottle/test/broken_small/021.png": {
+      "service_us": 64291,
+      "decision": 1,
+      "label": 1,
+      "score": 15.637635231018066
+    },
+    "bottle/test/contamination/000.png": {
+      "service_us": 64654,
+      "decision": 1,
+      "label": 1,
+      "score": 14.779550552368164
+    },
+    "bottle/test/contamination/001.png": {
+      "service_us": 64578,
+      "decision": 1,
+      "label": 1,
+      "score": 11.724018096923828
+    },
+    "bottle/test/contamination/002.png": {
+      "service_us": 64380,
+      "decision": 1,
+      "label": 1,
+      "score": 11.917197227478027
+    },
+    "bottle/test/contamination/003.png": {
+      "service_us": 64870,
+      "decision": 0,
+      "label": 1,
+      "score": 6.960252285003662
+    },
+    "bottle/test/contamination/004.png": {
+      "service_us": 63931,
+      "decision": 1,
+      "label": 1,
+      "score": 8.505376815795898
+    },
+    "bottle/test/contamination/005.png": {
+      "service_us": 63865,
+      "decision": 1,
+      "label": 1,
+      "score": 13.30034065246582
+    },
+    "bottle/test/contamination/006.png": {
+      "service_us": 64645,
+      "decision": 1,
+      "label": 1,
+      "score": 11.72695255279541
+    },
+    "bottle/test/contamination/007.png": {
+      "service_us": 64728,
+      "decision": 1,
+      "label": 1,
+      "score": 18.7388916015625
+    },
+    "bottle/test/contamination/008.png": {
+      "service_us": 64477,
+      "decision": 1,
+      "label": 1,
+      "score": 12.467256546020508
+    },
+    "bottle/test/contamination/009.png": {
+      "service_us": 63916,
+      "decision": 1,
+      "label": 1,
+      "score": 13.168116569519043
+    },
+    "bottle/test/contamination/010.png": {
+      "service_us": 64226,
+      "decision": 1,
+      "label": 1,
+      "score": 14.007579803466797
+    },
+    "bottle/test/contamination/011.png": {
+      "service_us": 64639,
+      "decision": 1,
+      "label": 1,
+      "score": 10.8765869140625
+    },
+    "bottle/test/contamination/012.png": {
+      "service_us": 64698,
+      "decision": 1,
+      "label": 1,
+      "score": 9.52519416809082
+    },
+    "bottle/test/contamination/013.png": {
+      "service_us": 64186,
+      "decision": 1,
+      "label": 1,
+      "score": 21.907608032226562
+    },
+    "bottle/test/contamination/014.png": {
+      "service_us": 64656,
+      "decision": 1,
+      "label": 1,
+      "score": 22.32910919189453
+    },
+    "bottle/test/contamination/015.png": {
+      "service_us": 65635,
+      "decision": 1,
+      "label": 1,
+      "score": 14.105904579162598
+    },
+    "bottle/test/contamination/016.png": {
+      "service_us": 64491,
+      "decision": 1,
+      "label": 1,
+      "score": 10.591208457946777
+    },
+    "bottle/test/contamination/017.png": {
+      "service_us": 64826,
+      "decision": 1,
+      "label": 1,
+      "score": 17.1893367767334
+    },
+    "bottle/test/contamination/018.png": {
+      "service_us": 64355,
+      "decision": 1,
+      "label": 1,
+      "score": 16.5125675201416
+    },
+    "bottle/test/contamination/019.png": {
+      "service_us": 64583,
+      "decision": 1,
+      "label": 1,
+      "score": 7.954939842224121
+    },
+    "bottle/test/contamination/020.png": {
+      "service_us": 64387,
+      "decision": 1,
+      "label": 1,
+      "score": 10.436633110046387
+    },
+    "bottle/test/good/000.png": {
+      "service_us": 64546,
+      "decision": 0,
+      "label": 0,
+      "score": 4.941427707672119
+    },
+    "bottle/test/good/001.png": {
+      "service_us": 64811,
+      "decision": 0,
+      "label": 0,
+      "score": 6.475348949432373
+    },
+    "bottle/test/good/002.png": {
+      "service_us": 64943,
+      "decision": 0,
+      "label": 0,
+      "score": 5.878274440765381
+    },
+    "bottle/test/good/003.png": {
+      "service_us": 64646,
+      "decision": 0,
+      "label": 0,
+      "score": 3.9787757396698
+    },
+    "bottle/test/good/004.png": {
+      "service_us": 64698,
+      "decision": 0,
+      "label": 0,
+      "score": 5.4156365394592285
+    },
+    "bottle/test/good/005.png": {
+      "service_us": 64675,
+      "decision": 0,
+      "label": 0,
+      "score": 4.411228656768799
+    },
+    "bottle/test/good/006.png": {
+      "service_us": 64243,
+      "decision": 1,
+      "label": 0,
+      "score": 8.523616790771484
+    },
+    "bottle/test/good/007.png": {
+      "service_us": 64171,
+      "decision": 0,
+      "label": 0,
+      "score": 5.744111061096191
+    },
+    "bottle/test/good/008.png": {
+      "service_us": 64512,
+      "decision": 0,
+      "label": 0,
+      "score": 4.412932872772217
+    },
+    "bottle/test/good/009.png": {
+      "service_us": 64503,
+      "decision": 0,
+      "label": 0,
+      "score": 4.715294361114502
+    },
+    "bottle/test/good/010.png": {
+      "service_us": 64217,
+      "decision": 0,
+      "label": 0,
+      "score": 5.0434041023254395
+    },
+    "bottle/test/good/011.png": {
+      "service_us": 64050,
+      "decision": 0,
+      "label": 0,
+      "score": 4.385890007019043
+    },
+    "bottle/test/good/012.png": {
+      "service_us": 64492,
+      "decision": 0,
+      "label": 0,
+      "score": 4.507289886474609
+    },
+    "bottle/test/good/013.png": {
+      "service_us": 64386,
+      "decision": 0,
+      "label": 0,
+      "score": 3.9317026138305664
+    },
+    "bottle/test/good/014.png": {
+      "service_us": 64987,
+      "decision": 0,
+      "label": 0,
+      "score": 4.5848212242126465
+    },
+    "bottle/test/good/015.png": {
+      "service_us": 64259,
+      "decision": 0,
+      "label": 0,
+      "score": 5.8665032386779785
+    },
+    "bottle/test/good/016.png": {
+      "service_us": 64315,
+      "decision": 0,
+      "label": 0,
+      "score": 5.122633934020996
+    },
+    "bottle/test/good/017.png": {
+      "service_us": 65114,
+      "decision": 0,
+      "label": 0,
+      "score": 5.900789260864258
+    },
+    "bottle/test/good/018.png": {
+      "service_us": 64295,
+      "decision": 0,
+      "label": 0,
+      "score": 4.822446346282959
+    },
+    "bottle/test/good/019.png": {
+      "service_us": 64847,
+      "decision": 0,
+      "label": 0,
+      "score": 7.384659290313721
+    },
+    "metal_nut/test/bent/000.png": {
+      "service_us": 64249,
+      "decision": 1,
+      "label": 1,
+      "score": 10.39119815826416
+    },
+    "metal_nut/test/bent/001.png": {
+      "service_us": 64687,
+      "decision": 1,
+      "label": 1,
+      "score": 9.38418960571289
+    },
+    "metal_nut/test/bent/002.png": {
+      "service_us": 64402,
+      "decision": 1,
+      "label": 1,
+      "score": 7.547327041625977
+    },
+    "metal_nut/test/bent/003.png": {
+      "service_us": 64799,
+      "decision": 1,
+      "label": 1,
+      "score": 10.350729942321777
+    },
+    "metal_nut/test/bent/004.png": {
+      "service_us": 64600,
+      "decision": 1,
+      "label": 1,
+      "score": 7.948618412017822
+    },
+    "metal_nut/test/bent/005.png": {
+      "service_us": 64245,
+      "decision": 1,
+      "label": 1,
+      "score": 8.081794738769531
+    },
+    "metal_nut/test/bent/006.png": {
+      "service_us": 63992,
+      "decision": 1,
+      "label": 1,
+      "score": 7.383135795593262
+    },
+    "metal_nut/test/bent/007.png": {
+      "service_us": 63932,
+      "decision": 0,
+      "label": 1,
+      "score": 6.751247882843018
+    },
+    "metal_nut/test/bent/008.png": {
+      "service_us": 64839,
+      "decision": 1,
+      "label": 1,
+      "score": 8.396466255187988
+    },
+    "metal_nut/test/bent/009.png": {
+      "service_us": 63922,
+      "decision": 1,
+      "label": 1,
+      "score": 13.77518081665039
+    },
+    "metal_nut/test/bent/010.png": {
+      "service_us": 64225,
+      "decision": 1,
+      "label": 1,
+      "score": 10.729536056518555
+    },
+    "metal_nut/test/bent/011.png": {
+      "service_us": 64595,
+      "decision": 1,
+      "label": 1,
+      "score": 13.418283462524414
+    },
+    "metal_nut/test/bent/012.png": {
+      "service_us": 64977,
+      "decision": 1,
+      "label": 1,
+      "score": 13.493114471435547
+    },
+    "metal_nut/test/bent/013.png": {
+      "service_us": 64344,
+      "decision": 1,
+      "label": 1,
+      "score": 14.031109809875488
+    },
+    "metal_nut/test/bent/014.png": {
+      "service_us": 64362,
+      "decision": 1,
+      "label": 1,
+      "score": 9.566643714904785
+    },
+    "metal_nut/test/bent/015.png": {
+      "service_us": 63959,
+      "decision": 1,
+      "label": 1,
+      "score": 8.296096801757812
+    },
+    "metal_nut/test/bent/016.png": {
+      "service_us": 64090,
+      "decision": 1,
+      "label": 1,
+      "score": 9.816645622253418
+    },
+    "metal_nut/test/bent/017.png": {
+      "service_us": 64756,
+      "decision": 1,
+      "label": 1,
+      "score": 10.003327369689941
+    },
+    "metal_nut/test/bent/018.png": {
+      "service_us": 63969,
+      "decision": 1,
+      "label": 1,
+      "score": 12.15200138092041
+    },
+    "metal_nut/test/bent/019.png": {
+      "service_us": 64549,
+      "decision": 1,
+      "label": 1,
+      "score": 8.325973510742188
+    },
+    "metal_nut/test/bent/020.png": {
+      "service_us": 64507,
+      "decision": 1,
+      "label": 1,
+      "score": 12.057424545288086
+    },
+    "metal_nut/test/bent/021.png": {
+      "service_us": 64085,
+      "decision": 1,
+      "label": 1,
+      "score": 7.863724231719971
+    },
+    "metal_nut/test/bent/022.png": {
+      "service_us": 64270,
+      "decision": 1,
+      "label": 1,
+      "score": 8.885958671569824
+    },
+    "metal_nut/test/bent/023.png": {
+      "service_us": 64017,
+      "decision": 1,
+      "label": 1,
+      "score": 9.792015075683594
+    },
+    "metal_nut/test/bent/024.png": {
+      "service_us": 63764,
+      "decision": 1,
+      "label": 1,
+      "score": 12.14530086517334
+    },
+    "metal_nut/test/color/000.png": {
+      "service_us": 63922,
+      "decision": 1,
+      "label": 1,
+      "score": 10.780040740966797
+    },
+    "metal_nut/test/color/001.png": {
+      "service_us": 64367,
+      "decision": 1,
+      "label": 1,
+      "score": 9.503095626831055
+    },
+    "metal_nut/test/color/002.png": {
+      "service_us": 64419,
+      "decision": 1,
+      "label": 1,
+      "score": 12.767674446105957
+    },
+    "metal_nut/test/color/003.png": {
+      "service_us": 64324,
+      "decision": 1,
+      "label": 1,
+      "score": 12.423226356506348
+    },
+    "metal_nut/test/color/004.png": {
+      "service_us": 64132,
+      "decision": 0,
+      "label": 1,
+      "score": 6.561070442199707
+    },
+    "metal_nut/test/color/005.png": {
+      "service_us": 64051,
+      "decision": 1,
+      "label": 1,
+      "score": 8.741185188293457
+    },
+    "metal_nut/test/color/006.png": {
+      "service_us": 64192,
+      "decision": 1,
+      "label": 1,
+      "score": 12.359156608581543
+    },
+    "metal_nut/test/color/007.png": {
+      "service_us": 64288,
+      "decision": 1,
+      "label": 1,
+      "score": 12.982596397399902
+    },
+    "metal_nut/test/color/008.png": {
+      "service_us": 64022,
+      "decision": 1,
+      "label": 1,
+      "score": 10.485453605651855
+    },
+    "metal_nut/test/color/009.png": {
+      "service_us": 63931,
+      "decision": 1,
+      "label": 1,
+      "score": 16.0152645111084
+    },
+    "metal_nut/test/color/010.png": {
+      "service_us": 64013,
+      "decision": 1,
+      "label": 1,
+      "score": 9.003229141235352
+    },
+    "metal_nut/test/color/011.png": {
+      "service_us": 64032,
+      "decision": 1,
+      "label": 1,
+      "score": 11.711050987243652
+    },
+    "metal_nut/test/color/012.png": {
+      "service_us": 64003,
+      "decision": 1,
+      "label": 1,
+      "score": 10.792398452758789
+    },
+    "metal_nut/test/color/013.png": {
+      "service_us": 64039,
+      "decision": 1,
+      "label": 1,
+      "score": 10.775137901306152
+    },
+    "metal_nut/test/color/014.png": {
+      "service_us": 64340,
+      "decision": 1,
+      "label": 1,
+      "score": 11.789846420288086
+    },
+    "metal_nut/test/color/015.png": {
+      "service_us": 64745,
+      "decision": 1,
+      "label": 1,
+      "score": 11.515591621398926
+    },
+    "metal_nut/test/color/016.png": {
+      "service_us": 65398,
+      "decision": 1,
+      "label": 1,
+      "score": 10.777948379516602
+    },
+    "metal_nut/test/color/017.png": {
+      "service_us": 64878,
+      "decision": 1,
+      "label": 1,
+      "score": 9.13370418548584
+    },
+    "metal_nut/test/color/018.png": {
+      "service_us": 64291,
+      "decision": 1,
+      "label": 1,
+      "score": 10.979860305786133
+    },
+    "metal_nut/test/color/019.png": {
+      "service_us": 63998,
+      "decision": 1,
+      "label": 1,
+      "score": 12.111893653869629
+    },
+    "metal_nut/test/color/020.png": {
+      "service_us": 64043,
+      "decision": 1,
+      "label": 1,
+      "score": 13.138096809387207
+    },
+    "metal_nut/test/color/021.png": {
+      "service_us": 65135,
+      "decision": 1,
+      "label": 1,
+      "score": 9.452646255493164
+    },
+    "metal_nut/test/flip/000.png": {
+      "service_us": 64146,
+      "decision": 1,
+      "label": 1,
+      "score": 12.183097839355469
+    },
+    "metal_nut/test/flip/001.png": {
+      "service_us": 64439,
+      "decision": 1,
+      "label": 1,
+      "score": 11.515207290649414
+    },
+    "metal_nut/test/flip/002.png": {
+      "service_us": 65059,
+      "decision": 1,
+      "label": 1,
+      "score": 12.526926040649414
+    },
+    "metal_nut/test/flip/003.png": {
+      "service_us": 64062,
+      "decision": 1,
+      "label": 1,
+      "score": 11.291702270507812
+    },
+    "metal_nut/test/flip/004.png": {
+      "service_us": 64155,
+      "decision": 1,
+      "label": 1,
+      "score": 11.401277542114258
+    },
+    "metal_nut/test/flip/005.png": {
+      "service_us": 63962,
+      "decision": 1,
+      "label": 1,
+      "score": 12.259900093078613
+    },
+    "metal_nut/test/flip/006.png": {
+      "service_us": 64194,
+      "decision": 1,
+      "label": 1,
+      "score": 11.759905815124512
+    },
+    "metal_nut/test/flip/007.png": {
+      "service_us": 64404,
+      "decision": 1,
+      "label": 1,
+      "score": 11.736268997192383
+    },
+    "metal_nut/test/flip/008.png": {
+      "service_us": 64336,
+      "decision": 1,
+      "label": 1,
+      "score": 11.306927680969238
+    },
+    "metal_nut/test/flip/009.png": {
+      "service_us": 64538,
+      "decision": 1,
+      "label": 1,
+      "score": 11.445329666137695
+    },
+    "metal_nut/test/flip/010.png": {
+      "service_us": 64792,
+      "decision": 1,
+      "label": 1,
+      "score": 12.94444751739502
+    },
+    "metal_nut/test/flip/011.png": {
+      "service_us": 64575,
+      "decision": 1,
+      "label": 1,
+      "score": 11.255200386047363
+    },
+    "metal_nut/test/flip/012.png": {
+      "service_us": 64664,
+      "decision": 1,
+      "label": 1,
+      "score": 12.709539413452148
+    },
+    "metal_nut/test/flip/013.png": {
+      "service_us": 64353,
+      "decision": 1,
+      "label": 1,
+      "score": 12.713895797729492
+    },
+    "metal_nut/test/flip/014.png": {
+      "service_us": 64405,
+      "decision": 1,
+      "label": 1,
+      "score": 11.958974838256836
+    },
+    "metal_nut/test/flip/015.png": {
+      "service_us": 64127,
+      "decision": 1,
+      "label": 1,
+      "score": 11.699846267700195
+    },
+    "metal_nut/test/flip/016.png": {
+      "service_us": 64013,
+      "decision": 1,
+      "label": 1,
+      "score": 12.105334281921387
+    },
+    "metal_nut/test/flip/017.png": {
+      "service_us": 64587,
+      "decision": 1,
+      "label": 1,
+      "score": 10.5309476852417
+    },
+    "metal_nut/test/flip/018.png": {
+      "service_us": 65001,
+      "decision": 1,
+      "label": 1,
+      "score": 10.962820053100586
+    },
+    "metal_nut/test/flip/019.png": {
+      "service_us": 64114,
+      "decision": 1,
+      "label": 1,
+      "score": 11.55090045928955
+    },
+    "metal_nut/test/flip/020.png": {
+      "service_us": 64306,
+      "decision": 1,
+      "label": 1,
+      "score": 12.344095230102539
+    },
+    "metal_nut/test/flip/021.png": {
+      "service_us": 65160,
+      "decision": 1,
+      "label": 1,
+      "score": 11.464375495910645
+    },
+    "metal_nut/test/flip/022.png": {
+      "service_us": 64371,
+      "decision": 1,
+      "label": 1,
+      "score": 12.228009223937988
+    },
+    "metal_nut/test/good/000.png": {
+      "service_us": 64350,
+      "decision": 1,
+      "label": 0,
+      "score": 7.381339073181152
+    },
+    "metal_nut/test/good/001.png": {
+      "service_us": 64033,
+      "decision": 0,
+      "label": 0,
+      "score": 6.389566898345947
+    },
+    "metal_nut/test/good/002.png": {
+      "service_us": 64397,
+      "decision": 1,
+      "label": 0,
+      "score": 7.781259059906006
+    },
+    "metal_nut/test/good/003.png": {
+      "service_us": 64314,
+      "decision": 0,
+      "label": 0,
+      "score": 6.14640474319458
+    },
+    "metal_nut/test/good/004.png": {
+      "service_us": 64369,
+      "decision": 0,
+      "label": 0,
+      "score": 5.8100762367248535
+    },
+    "metal_nut/test/good/005.png": {
+      "service_us": 64114,
+      "decision": 0,
+      "label": 0,
+      "score": 6.352033615112305
+    },
+    "metal_nut/test/good/006.png": {
+      "service_us": 64066,
+      "decision": 0,
+      "label": 0,
+      "score": 6.6683573722839355
+    },
+    "metal_nut/test/good/007.png": {
+      "service_us": 64073,
+      "decision": 0,
+      "label": 0,
+      "score": 6.98684549331665
+    },
+    "metal_nut/test/good/008.png": {
+      "service_us": 64140,
+      "decision": 0,
+      "label": 0,
+      "score": 6.563221454620361
+    },
+    "metal_nut/test/good/009.png": {
+      "service_us": 64206,
+      "decision": 0,
+      "label": 0,
+      "score": 6.149643421173096
+    },
+    "metal_nut/test/good/010.png": {
+      "service_us": 64109,
+      "decision": 0,
+      "label": 0,
+      "score": 6.679882049560547
+    },
+    "metal_nut/test/good/011.png": {
+      "service_us": 64176,
+      "decision": 0,
+      "label": 0,
+      "score": 6.213653087615967
+    },
+    "metal_nut/test/good/012.png": {
+      "service_us": 64682,
+      "decision": 0,
+      "label": 0,
+      "score": 7.309460163116455
+    },
+    "metal_nut/test/good/013.png": {
+      "service_us": 64670,
+      "decision": 0,
+      "label": 0,
+      "score": 6.633133888244629
+    },
+    "metal_nut/test/good/014.png": {
+      "service_us": 64599,
+      "decision": 0,
+      "label": 0,
+      "score": 5.834074020385742
+    },
+    "metal_nut/test/good/015.png": {
+      "service_us": 64391,
+      "decision": 0,
+      "label": 0,
+      "score": 6.547433853149414
+    },
+    "metal_nut/test/good/016.png": {
+      "service_us": 63953,
+      "decision": 0,
+      "label": 0,
+      "score": 6.345539093017578
+    },
+    "metal_nut/test/good/017.png": {
+      "service_us": 64321,
+      "decision": 0,
+      "label": 0,
+      "score": 6.026506423950195
+    },
+    "metal_nut/test/good/018.png": {
+      "service_us": 65033,
+      "decision": 0,
+      "label": 0,
+      "score": 5.705838680267334
+    },
+    "metal_nut/test/good/019.png": {
+      "service_us": 64857,
+      "decision": 0,
+      "label": 0,
+      "score": 6.174128532409668
+    },
+    "metal_nut/test/good/020.png": {
+      "service_us": 64328,
+      "decision": 0,
+      "label": 0,
+      "score": 5.972214698791504
+    },
+    "metal_nut/test/good/021.png": {
+      "service_us": 64114,
+      "decision": 0,
+      "label": 0,
+      "score": 6.300119400024414
+    },
+    "metal_nut/test/scratch/000.png": {
+      "service_us": 64177,
+      "decision": 0,
+      "label": 1,
+      "score": 6.51551628112793
+    },
+    "metal_nut/test/scratch/001.png": {
+      "service_us": 64478,
+      "decision": 1,
+      "label": 1,
+      "score": 9.583528518676758
+    },
+    "metal_nut/test/scratch/002.png": {
+      "service_us": 64408,
+      "decision": 1,
+      "label": 1,
+      "score": 11.246047973632812
+    },
+    "metal_nut/test/scratch/003.png": {
+      "service_us": 64214,
+      "decision": 1,
+      "label": 1,
+      "score": 9.619589805603027
+    },
+    "metal_nut/test/scratch/004.png": {
+      "service_us": 64287,
+      "decision": 1,
+      "label": 1,
+      "score": 11.94509506225586
+    },
+    "metal_nut/test/scratch/005.png": {
+      "service_us": 64749,
+      "decision": 0,
+      "label": 1,
+      "score": 7.041830539703369
+    },
+    "metal_nut/test/scratch/006.png": {
+      "service_us": 64687,
+      "decision": 1,
+      "label": 1,
+      "score": 9.037922859191895
+    },
+    "metal_nut/test/scratch/007.png": {
+      "service_us": 64076,
+      "decision": 1,
+      "label": 1,
+      "score": 13.4576416015625
+    },
+    "metal_nut/test/scratch/008.png": {
+      "service_us": 63984,
+      "decision": 1,
+      "label": 1,
+      "score": 9.46662425994873
+    },
+    "metal_nut/test/scratch/009.png": {
+      "service_us": 63937,
+      "decision": 1,
+      "label": 1,
+      "score": 9.338006973266602
+    },
+    "metal_nut/test/scratch/010.png": {
+      "service_us": 64185,
+      "decision": 1,
+      "label": 1,
+      "score": 8.020989418029785
+    },
+    "metal_nut/test/scratch/011.png": {
+      "service_us": 64297,
+      "decision": 1,
+      "label": 1,
+      "score": 9.100875854492188
+    },
+    "metal_nut/test/scratch/012.png": {
+      "service_us": 64185,
+      "decision": 1,
+      "label": 1,
+      "score": 10.26387882232666
+    },
+    "metal_nut/test/scratch/013.png": {
+      "service_us": 64497,
+      "decision": 1,
+      "label": 1,
+      "score": 13.497088432312012
+    },
+    "metal_nut/test/scratch/014.png": {
+      "service_us": 64252,
+      "decision": 1,
+      "label": 1,
+      "score": 9.141623497009277
+    },
+    "metal_nut/test/scratch/015.png": {
+      "service_us": 64568,
+      "decision": 1,
+      "label": 1,
+      "score": 12.191268920898438
+    },
+    "metal_nut/test/scratch/016.png": {
+      "service_us": 64378,
+      "decision": 1,
+      "label": 1,
+      "score": 8.016833305358887
+    },
+    "metal_nut/test/scratch/017.png": {
+      "service_us": 64772,
+      "decision": 1,
+      "label": 1,
+      "score": 10.501357078552246
+    },
+    "metal_nut/test/scratch/018.png": {
+      "service_us": 63895,
+      "decision": 1,
+      "label": 1,
+      "score": 12.738280296325684
+    },
+    "metal_nut/test/scratch/019.png": {
+      "service_us": 64340,
+      "decision": 1,
+      "label": 1,
+      "score": 9.628639221191406
+    },
+    "metal_nut/test/scratch/020.png": {
+      "service_us": 64888,
+      "decision": 0,
+      "label": 1,
+      "score": 6.819285869598389
+    },
+    "metal_nut/test/scratch/021.png": {
+      "service_us": 64481,
+      "decision": 1,
+      "label": 1,
+      "score": 7.440771102905273
+    },
+    "metal_nut/test/scratch/022.png": {
+      "service_us": 64220,
+      "decision": 0,
+      "label": 1,
+      "score": 6.612768650054932
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "table_s1_configurations": [
+    {
+      "channels": 2,
+      "slots": 3,
+      "generations": 2,
+      "states": 592,
+      "transitions": 4136,
+      "violations": 0,
+      "held_release_checks": 720,
+      "terminal_states": 1,
+      "elapsed_s": 0.021
+    },
+    {
+      "channels": 2,
+      "slots": 3,
+      "generations": 3,
+      "states": 1332,
+      "transitions": 9348,
+      "violations": 0,
+      "held_release_checks": null,
+      "terminal_states": null,
+      "elapsed_s": 0.045
+    },
+    {
+      "channels": 2,
+      "slots": 4,
+      "generations": 2,
+      "states": 1040,
+      "transitions": 7688,
+      "violations": 0,
+      "held_release_checks": null,
+      "terminal_states": null,
+      "elapsed_s": 0.037
+    },
+    {
+      "channels": 2,
+      "slots": 4,
+      "generations": 3,
+      "states": 2340,
+      "transitions": 17352,
+      "violations": 0,
+      "held_release_checks": null,
+      "terminal_states": null,
+      "elapsed_s": 0.084
+    },
+    {
+      "channels": 3,
+      "slots": 3,
+      "generations": 2,
+      "states": 8896,
+      "transitions": 85008,
+      "violations": 0,
+      "held_release_checks": null,
+      "terminal_states": null,
+      "elapsed_s": 0.542
+    },
+    {
+      "channels": 3,
+      "slots": 3,
+      "generations": 3,
+      "states": 30024,
+      "transitions": 288900,
+      "violations": 0,
+      "held_release_checks": null,
+      "terminal_states": null,
+      "elapsed_s": 1.9
+    },
+    {
+      "channels": 3,
+      "slots": 4,
+      "generations": 2,
+      "states": 23104,
+      "transitions": 244656,
+      "violations": 0,
+      "held_release_checks": null,
+      "terminal_states": null,
+      "elapsed_s": 1.619
+    },
+    {
+      "channels": 3,
+      "slots": 4,
+      "generations": 3,
+      "states": 77976,
+      "transitions": 829224,
+      "violations": 0,
+      "held_release_checks": null,
+      "terminal_states": null,
+      "elapsed_s": 5.579
+    }
+  ],
+  "table_s2_diagnostics": {
+    "configuration": [
+      2,
+      3,
+      2
+    ],
+    "states": 592,
+    "transitions": 4136,
+    "held_descriptor_immediate_release_checks": 720,
+    "conditional_release_reachability": "passed",
+    "unconditional_liveness": "not established; missing evidence admits infinite held self-loops",
+    "terminal_states": 1,
+    "terminal_scope": "generation exhaustion prevents further restart",
+    "wrap_diagnostic": {
+      "modulus": 4,
+      "old_identity": [
+        0,
+        0,
+        0
+      ],
+      "reused_identity": [
+        0,
+        0,
+        0
+      ],
+      "naive_modular_matching_accepts_delayed_duplicate": true,
+      "required_policy": "fail closed before identity reuse, or qualified evidence drain plus a fresh non-reused session identity",
+      "concrete_trace": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

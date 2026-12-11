@@ -1,0 +1,9 @@
+AArch64 DescriptorPublish_relaxed
+{
+0:X1=data; 0:X3=published; 1:X1=data; 1:X3=published;
+}
+P0 | P1;
+MOV W0,#1 | LDR W2,[X3];
+STR W0,[X1] | LDR W4,[X1];
+STR W0,[X3] | ;
+exists (1:X2=1 /\ 1:X4=0)

@@ -1,0 +1,14 @@
+{
+  "paired_seeds": 360,
+  "delivery_percent": {
+    "lease_hold_2": 83.22916666666667,
+    "domain_drain_2": 72.48611111111111,
+    "domain_drain_4": 88.40972222222223,
+    "fixed_partition_4": 86.875
+  },
+  "provisioned_domain_minus_two_slot_perlease_pp": {
+    "mean": 5.180555555555555,
+    "lo": 4.858796296296296,
+    "hi": 5.50462962962963
+  }
+}

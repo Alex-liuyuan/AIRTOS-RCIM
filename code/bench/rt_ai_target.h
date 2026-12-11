@@ -1,0 +1,4 @@
+#ifndef EXPERIMENT_TARGET_H
+#define EXPERIMENT_TARGET_H
+#define RT_AI_CACHE_LINE_BYTES 64U
+#endif

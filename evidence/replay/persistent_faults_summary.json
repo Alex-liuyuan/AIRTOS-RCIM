@@ -1,0 +1,47 @@
+[
+  {
+    "held": 0,
+    "available": 8,
+    "mean_delivered_percent": 92.97083333333335
+  },
+  {
+    "held": 1,
+    "available": 7,
+    "mean_delivered_percent": 92.97083333333335
+  },
+  {
+    "held": 2,
+    "available": 6,
+    "mean_delivered_percent": 92.97083333333335
+  },
+  {
+    "held": 3,
+    "available": 5,
+    "mean_delivered_percent": 92.97083333333335
+  },
+  {
+    "held": 4,
+    "available": 4,
+    "mean_delivered_percent": 92.97083333333335
+  },
+  {
+    "held": 5,
+    "available": 3,
+    "mean_delivered_percent": 92.97083333333335
+  },
+  {
+    "held": 6,
+    "available": 2,
+    "mean_delivered_percent": 92.97083333333335
+  },
+  {
+    "held": 7,
+    "available": 1,
+    "mean_delivered_percent": 88.89583333333331
+  },
+  {
+    "held": 8,
+    "available": 0,
+    "mean_delivered_percent": 0.0
+  }
+]
